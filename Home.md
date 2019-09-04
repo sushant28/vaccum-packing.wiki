@@ -5,3 +5,13 @@ Vacuum packing reduces atmospheric oxygen, limiting the growth of aerobic bacter
 Vacuum packing greatly reduces the bulk of non-food items. For example, clothing and bedding can be stored in bags evacuated with a domestic vacuum cleaneror a dedicated vacuum sealer. This technique is sometimes used to compact household waste, for example where a charge is made for each full bag collected.
 Vacuum packaging products, using plastic bags, canisters, bottles, or mason jars, are available for home use.
 For delicate food items which might be crushed by the vacuum packing process (such as potato chips), an alternative is to replace the interior gas with nitrogen. This has the same effect of inhibiting deterioration due to the removal of oxygen
+
+Reference
+1.	 Perdue, R (2009), "Vacuum Packaging", in Yam, K L (ed.), Encyclopedia of Packaging Technology, Wiley (published 2010), ISBN 978-0-470-08704-6
+2.	^ Soroka, W. Illustrated Glossary of Packaging Terminology (Second ed.). Institute of Packaging Professionals.
+3.	^ Ingenuity, Plastic. "PET vs. PVC: Which Material is Better for Packaging?". Retrieved 2017-12-19.
+4.	^ Gorris, L G M (1992). "Modified Atmosphere and Vacuum Packaging to Extend the Shelf Life of Respiring Food Products" (PDF). HortTechnology. 2 (3): 303–309. Retrieved August 14, 2018.
+
+
+
+Video link:- https://youtu.be/mHkuOgZQ-yY
