@@ -17,8 +17,8 @@ Reference
 4.	^ Gorris, L G M (1992). "Modified Atmosphere and Vacuum Packaging to Extend the Shelf Life of Respiring Food Products" (PDF). HortTechnology. 2 (3): 303–309. Retrieved August 14, 2018.
 
 
+[vaccum packing machine]((Vi(httpsdeo link:- https://youtu.be/mHkuOgZQ-yY !))
 
-Video link:- https://youtu.be/mHkuOgZQ-yY ![image](https://previews.123rf.com/images/gylya/gylya1801/gylya180100130/94190970-vegetables-in-sealed-vacuum-packing-bags-su-video-cooking-selective-focus.jpg)
 
 
 How long the warranty is for vacuum sealer machine to store food normally? Does it still add antiseptic agents after vacuuming? What is working principle of vacuuming preservation?
